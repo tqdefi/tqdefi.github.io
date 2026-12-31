@@ -27,8 +27,8 @@
     <div class="container nav-inner">
       <a class="brand-lockup brand-lockup--2d" href="/" aria-label="Teacher's Pet — Return Home" aria-current="page">
         <picture>
-          <source srcset="./assets/img/brand/logo-navbar-2d.webp" type="image/webp" />
-          <img src="./assets/img/brand/logo-navbar-2d.png" alt="Teacher's Pet" width="1193" height="393" />
+          <source srcset="./assets/img/brand/logo-official.webp" type="image/webp" />
+          <img src="./assets/img/brand/logo-official.png" alt="Teacher's Pet logo with the graduation-cap mascot, flying envelope, and four Squad Mailmojis" width="1251" height="590" />
         </picture>
       </a>
 
@@ -59,8 +59,8 @@
       <div class="mobile-drawer__head">
         <a class="brand-lockup brand-lockup--2d" href="/" aria-label="Teacher's Pet — Return Home">
           <picture>
-          <source srcset="./assets/img/brand/logo-navbar-2d.webp" type="image/webp" />
-          <img src="./assets/img/brand/logo-navbar-2d.png" alt="Teacher's Pet" width="1193" height="393" />
+          <source srcset="./assets/img/brand/logo-official.webp" type="image/webp" />
+          <img src="./assets/img/brand/logo-official.png" alt="Teacher's Pet logo with the graduation-cap mascot, flying envelope, and four Squad Mailmojis" width="1251" height="590" />
         </picture>
         </a>
         <button type="button" class="menu-toggle" data-menu-close aria-label="Close menu">✕</button>
@@ -127,6 +127,9 @@
       </div>
     </section>
 
+    <div class="scroll-sentinel" data-scroll-sentinel aria-hidden="true"></div>
+
+
     <!-- Interactive "Send One News Note" Mini-Simulator -->
     <section id="try-note" class="band band--paper" aria-labelledby="sim-heading">
       <div class="container">
@@ -148,8 +151,8 @@
               data-note="Maya · 3rd Period — &quot;Maya volunteered to read aloud today and nailed every paragraph!&quot;"
               data-reply="Parent reply: &quot;She came home beaming — thank you for catching that!&quot;">1. Maya read aloud</button>
             <button type="button" class="filter-chip" data-sim-pick aria-pressed="false"
-              data-note="Jordan · 5th Period — &quot;Jordan stayed after the bell to help a classmate pick up dropped lab sheets.&quot;"
-              data-reply="Parent reply: &quot;We rarely get happy calls from school. This made our whole night.&quot;">2. Jordan helped out</button>
+              data-note="Leo · 2nd Period — &quot;Leo kept revising his paragraph until the opening sentence finally clicked.&quot;"
+              data-reply="Parent reply: &quot;Thank you for noticing how hard he worked on that.&quot;">2. Leo revised his paragraph</button>
             <button type="button" class="filter-chip" data-sim-pick aria-pressed="false"
               data-note="Mateo · Band — &quot;Mateo locked in the tough rhythm section on the very first run-through!&quot;"
               data-reply="Family reply (ES): &quot;¡Qué alegría! Gracias por compartirlo con nosotros.&quot;">3. Mateo nailed rhythm</button>
@@ -219,8 +222,8 @@
 
           <blockquote class="quote-sticker">
             <span class="quote-sticker__label">Example note</span>
-            <p style="margin-bottom:8px;"><em>"Just wanted you to know: Jordan stayed after to help a classmate clean up today. Kind, steady, and appreciated."</em></p>
-            <footer class="muted">— From Jordan's teacher</footer>
+            <p style="margin-bottom:8px;"><em>"Just wanted you to know: Ava welcomed a new classmate at lunch and made sure they had someone to sit with. Kind, thoughtful, and appreciated."</em></p>
+            <footer class="muted">— From Ava's teacher</footer>
           </blockquote>
 
           <p><a href="/loop/#quiet-wins" style="font-weight:800;">See how quiet wins are celebrated →</a></p>
@@ -269,9 +272,9 @@
         <article class="founder-note">
           <span class="founder-note__stamp">✉ From the classroom</span>
           <h2 id="founder-heading" style="font-size:1.8rem;">Built by a teacher, for teachers.</h2>
-          <p>I'm Taylor. I've spent 12 years in K–12 classrooms. I also spent two years working in digital transformation away from the classroom, and that brief time away helped me see how new technology could give teachers some of their time back — and the opportunity Teacher's Pet could bring to schools and their communities alike. I came up with it after spending most of my free period trying to remember the notes I wanted to send home.</p>
-          <p>Then came the slow part: finding each student in my LMS, copying their guardian's contact information, and typing out the email. I wanted a way to catch those notes between bells and get them home without losing the rest of my planning time — while keeping students' information safe and secure.</p>
-          <p>I can’t wait to see how your own Teacher's Pet will serve both you and your community!</p>
+          <p>I'm Taylor. I've spent 12 years in K–12 classrooms. I've also spent two years working in digital transformation away from the classroom. That brief time away helped me see how new technology could give teachers some of their time back and the opportunity Teacher's Pet could bring to schools and their communities alike. I came up with it after spending most of my free period trying to remember the notes I wanted to send home.</p>
+          <p>Then came the slow part: finding each student in the school's student database, copying their guardian's contact information, and typing out the email. I wanted a way to catch those notes between bells and get them home without losing the rest of my planning time — while keeping students' information safe and secure.</p>
+          <p>I can’t wait to see how your own Teacher's Pet will serve both you and your educational community!</p>
           <p class="founder-sig">— Taylor</p>
         </article>
 
@@ -375,8 +378,8 @@
       <div class="footer-grid">
         <div>
           <picture>
-            <source srcset="./assets/img/brand/logo-navbar-2d.webp" type="image/webp" />
-            <img class="footer-logo-2d" src="./assets/img/brand/logo-navbar-2d.png" alt="Teacher's Pet 2D logo lockup" width="1193" height="393" loading="lazy" decoding="async" />
+            <source srcset="./assets/img/brand/logo-official.webp" type="image/webp" />
+            <img class="footer-logo-2d" src="./assets/img/brand/logo-official.png" alt="Teacher's Pet logo with the graduation-cap mascot, flying envelope, and four Squad Mailmojis" width="1251" height="590" loading="lazy" decoding="async" />
           </picture>
           <p style="font-weight:700;margin-bottom:4px;">Built by a teacher, for teachers.</p>
           <p class="muted" style="margin:0;">Voice-first parent communication that keeps students' information safe and secure.</p>
@@ -458,5 +461,12 @@
 
   
   <script src="./assets/app.js" defer></script>
+  <button type="button" class="back-top-glide" data-back-top data-visible="false" aria-label="Back to top">
+    <picture>
+      <source srcset="./assets/img/brand/companion-envelope-2d.webp" type="image/webp" />
+      <img src="./assets/img/brand/companion-envelope-2d.png" alt="" width="325" height="186" loading="lazy" decoding="async" />
+    </picture>
+    <span>Top ↑</span>
+  </button>
 </body>
 </html>
